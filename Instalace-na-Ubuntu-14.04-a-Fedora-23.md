@@ -19,6 +19,7 @@ Projekt je stavěn na Django 1.9 a pro jeho běj je nutné mít nainstalován `P
   ```
   ./manage.py runserver
   ```
-Pozn by @KosiehBarter: Fedora 23>= ma v sobe Python3.4 by default.
+
+* Pozn by @KosiehBarter: Fedora 23>= ma v sobe Python3.4 by default.
 
 Server nyní běží na [[http://localhost:8000]]
