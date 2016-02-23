@@ -1,6 +1,6 @@
 # Co chceme, aby Jízdoteka uměla?
 
-* vyhledání dostupné trasy z A do C, přes B
+1. vyhledání dostupné trasy z A do C, přes B
 * možnost přihlásit i na úsek B do C, ale upřednostnit (otázka řazení výsledků) ve výpisu trasy, které vedou B do C přímo
 * nechat zcela na řidiči, jakou cenu si říct za trasu i úsek, minimální cena je obecně naprostý nesmysl. 0Kč je taky zcela validní cena.
 * možnost označit mezizastávky jako pouze výstupní, aby se nenabízely trasy např. na pár km.
