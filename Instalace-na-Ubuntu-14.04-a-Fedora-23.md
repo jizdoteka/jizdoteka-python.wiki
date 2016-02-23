@@ -1,14 +1,19 @@
 Nainstalovat pip
 
 * ubuntu:
-    aptitude install python3-pip
+```
+aptitude install python3-pip
+```
+
 * fedora: (treba dodat RPMFusion)
-    dnf install python3-pip
+```
+dnf install python3-pip
+```
 
 Nainstalovat zavislosti
-
-    pip3 install -r requirements.txt
-
+```
+pip3 install -r requirements.txt
+```
 Spustit server
 
     ./manage.py runserver
