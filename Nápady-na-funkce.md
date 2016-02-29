@@ -25,7 +25,11 @@ Podněty výše pochází z hlav těchto lidí (snad jsem na nikoho nezapoměl):
 
 Added by Karel Valek - napady od ridice spolujizdy
 * doba pred odjezdem moc kratka
+* ** Jde o funkci, ktera se bude ridice ptat, jestli pojede, nebo ne. Puvodne jsem to planoval den pred jizdou, nicmene doba je kratka a tim padem bude potreba vice casu - min. 3 dny pred odjezdem.
 * opakovani: urcity interval
+* ** Jak moc, jestli jednou za tyden, jednou za mesic, atd.
 * verejne vzkazy
+* ** Tady bych to moc nerozepisoval, v podstate stejne, jako u Jizdomatu.
 * cela konverzace
+* ** Poucit se z chyby BlaBlaCaru a udelat konverzaci verejne, tzn jako u Jizdomatu.
 * otevrit profil po uskutecneni spolujizdy
