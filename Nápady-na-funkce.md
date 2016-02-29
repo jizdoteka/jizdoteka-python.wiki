@@ -22,3 +22,10 @@ Podněty výše pochází z hlav těchto lidí (snad jsem na nikoho nezapoměl):
 * Martin Pavlásek
 * Jan Pokorný
 * Lukáš Smelík
+
+Added by Karel Valek - napady od ridice spolujizdy
+* doba pred odjezdem moc kratka
+* opakovani: urcity interval
+* verejne vzkazy
+* cela konverzace
+* otevrit profil po uskutecneni spolujizdy
