@@ -33,3 +33,6 @@ Added by Karel Valek - napady od ridice spolujizdy
 * cela konverzace
 * ** Poucit se z chyby BlaBlaCaru a udelat konverzaci verejne, tzn jako u Jizdomatu.
 * otevrit profil po uskutecneni spolujizdy
+* ** Pro dohledani cestujiciho, v pripade, ze si neco zapomnel v aute a jinak kontakt na dalsi spolujizdu - ?
+* Moznost zmenit cas odjezdu
+* ** vyhnout se chyby Blabla a umoznit zmenu casu odjezdu
