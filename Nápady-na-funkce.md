@@ -16,6 +16,8 @@
 * **Možnost** dohodnout **převozu** nejen lidí, ale i třeba **věcí** ("zapoměl jsem doma knížku, co potřebuju vrátit do školy")
 * **spojovat spolujízdy** (Brno - Praha, Praha - Liberec), pokud tam vychází nějaký rozumný čas na přestup
 * **export** jízd do Google **kalendáře**
+* **hodnocení** jízdy
+* **blacklist** řidičů - z pohledu cestujících ("s řidičem X už bych víckrát nechtěl jet")
 
 ***
 Podněty výše pochází z hlav těchto lidí (snad jsem na nikoho nezapoměl):
